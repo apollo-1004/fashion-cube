@@ -4,3 +4,4 @@
 2020-09-14 12:20:16 +0000 - Added support for user avatars
 2020-09-17 09:09:36 +0000 - Implemented RESTful API endpoints
 2020-09-19 09:59:07 +0000 - Added logging for debugging purposes
+2020-09-19 13:55:56 +0000 - Updated third-party libraries
