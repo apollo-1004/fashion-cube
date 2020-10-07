@@ -13,3 +13,4 @@
 2020-09-26 20:29:26 +0000 - Added support for error reporting
 2020-09-27 17:18:27 +0000 - Implemented role-based access control
 2020-10-06 13:14:03 +0000 - Added support for error reporting
+2020-10-07 16:22:35 +0000 - Fixed issue with infinite scroll
