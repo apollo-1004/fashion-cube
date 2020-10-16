@@ -17,3 +17,4 @@
 2020-10-09 19:03:32 +0000 - Added support for web sockets
 2020-10-09 20:11:26 +0000 - Refactored error handling logic
 2020-10-16 12:21:39 +0000 - Resolved merge conflicts
+2020-10-16 12:07:23 +0000 - Updated configuration settings
