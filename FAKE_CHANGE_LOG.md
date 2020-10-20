@@ -25,3 +25,4 @@
 2020-10-20 09:09:46 +0000 - Documented API endpoints
 2020-10-20 20:27:59 +0000 - Fixed security vulnerability
 2020-10-20 19:13:28 +0000 - Fixed bug in user session management
+2020-10-20 16:59:49 +0000 - Fixed issue with timezone conversion
