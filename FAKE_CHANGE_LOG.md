@@ -22,3 +22,4 @@
 2020-10-16 12:27:21 +0000 - Resolved compatibility issues with Python 3.9
 2020-10-19 15:28:30 +0000 - Optimized performance of sorting algorithm
 2020-10-19 09:41:20 +0000 - Implemented client-side pagination
+2020-10-20 09:09:46 +0000 - Documented API endpoints
