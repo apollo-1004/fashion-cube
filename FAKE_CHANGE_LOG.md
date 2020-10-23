@@ -31,3 +31,4 @@
 2020-10-22 18:40:16 +0000 - Updated third-party libraries
 2020-10-22 16:04:47 +0000 - Resolved merge conflicts
 2020-10-22 18:48:29 +0000 - Fixed issue with file permissions
+2020-10-23 15:17:02 +0000 - Documented API endpoints
