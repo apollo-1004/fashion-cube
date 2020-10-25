@@ -35,3 +35,4 @@
 2020-10-25 15:33:25 +0000 - Fixed issue with database connection pooling
 2020-10-25 17:54:57 +0000 - Updated documentation with examples
 2020-10-25 10:40:56 +0000 - Implemented client-side pagination
+2020-10-25 14:56:56 +0000 - Added support for Docker deployment
