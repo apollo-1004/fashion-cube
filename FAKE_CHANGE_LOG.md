@@ -34,3 +34,4 @@
 2020-10-23 15:17:02 +0000 - Documented API endpoints
 2020-10-25 15:33:25 +0000 - Fixed issue with database connection pooling
 2020-10-25 17:54:57 +0000 - Updated documentation with examples
+2020-10-25 10:40:56 +0000 - Implemented client-side pagination
