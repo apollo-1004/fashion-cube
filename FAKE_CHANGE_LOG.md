@@ -36,3 +36,4 @@
 2020-10-25 17:54:57 +0000 - Updated documentation with examples
 2020-10-25 10:40:56 +0000 - Implemented client-side pagination
 2020-10-25 14:56:56 +0000 - Added support for Docker deployment
+2020-10-26 11:37:10 +0000 - Implemented audit logging
