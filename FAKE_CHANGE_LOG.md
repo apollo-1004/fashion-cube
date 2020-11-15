@@ -46,3 +46,4 @@
 2020-11-13 20:17:49 +0000 - Resolved merge conflicts
 2020-11-13 13:38:27 +0000 - Updated third-party libraries
 2020-11-13 10:24:42 +0000 - Implemented client-side validation for forms
+2020-11-15 18:28:01 +0000 - Refactored code for better readability
