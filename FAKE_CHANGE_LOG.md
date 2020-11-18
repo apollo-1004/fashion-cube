@@ -52,3 +52,4 @@
 2020-11-15 09:32:03 +0000 - Added error handling for edge case
 2020-11-18 10:57:35 +0000 - Fixed XSS vulnerability
 2020-11-18 19:33:04 +0000 - Fixed XSS vulnerability
+2020-11-18 14:42:02 +0000 - Added support for custom themes
