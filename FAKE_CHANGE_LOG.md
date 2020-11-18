@@ -50,3 +50,4 @@
 2020-11-15 19:23:12 +0000 - Fixed broken integration tests
 2020-11-15 15:38:03 +0000 - Refactored JavaScript code for better modularity
 2020-11-15 09:32:03 +0000 - Added error handling for edge case
+2020-11-18 10:57:35 +0000 - Fixed XSS vulnerability
