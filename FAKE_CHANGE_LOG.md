@@ -53,3 +53,4 @@
 2020-11-18 10:57:35 +0000 - Fixed XSS vulnerability
 2020-11-18 19:33:04 +0000 - Fixed XSS vulnerability
 2020-11-18 14:42:02 +0000 - Added support for custom themes
+2020-11-23 08:38:08 +0000 - Fixed issue with timezone conversion
