@@ -56,3 +56,4 @@
 2020-11-23 08:38:08 +0000 - Fixed issue with timezone conversion
 2020-11-26 16:50:05 +0000 - Added support for user avatars
 2020-11-26 19:49:07 +0000 - Fixed issue with timezone conversion
+2020-11-30 17:30:35 +0000 - Fixed issue with memory
