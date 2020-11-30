@@ -58,3 +58,4 @@
 2020-11-26 19:49:07 +0000 - Fixed issue with timezone conversion
 2020-11-30 17:30:35 +0000 - Fixed issue with memory
 2020-11-30 11:36:59 +0000 - Removed deprecated code
+2020-11-30 14:58:45 +0000 - Added error handling for edge case
