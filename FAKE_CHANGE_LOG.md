@@ -61,3 +61,4 @@
 2020-11-30 14:58:45 +0000 - Added error handling for edge case
 2020-11-30 20:24:17 +0000 - Implemented password hashing for user authentication
 2020-12-02 16:13:27 +0000 - Added error handling for edge case
+2020-12-02 09:12:44 +0000 - Fixed memory leak issue
