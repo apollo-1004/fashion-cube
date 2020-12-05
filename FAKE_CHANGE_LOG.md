@@ -63,3 +63,4 @@
 2020-12-02 16:13:27 +0000 - Added error handling for edge case
 2020-12-02 09:12:44 +0000 - Fixed memory leak issue
 2020-12-05 20:55:45 +0000 - Fixed issue with file downloads
+2020-12-05 18:15:22 +0000 - Implemented audit logging
