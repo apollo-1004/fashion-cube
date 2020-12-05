@@ -64,3 +64,4 @@
 2020-12-02 09:12:44 +0000 - Fixed memory leak issue
 2020-12-05 20:55:45 +0000 - Fixed issue with file downloads
 2020-12-05 18:15:22 +0000 - Implemented audit logging
+2020-12-05 15:03:46 +0000 - Fixed issue with memory
