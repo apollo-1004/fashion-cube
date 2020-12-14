@@ -70,3 +70,4 @@
 2020-12-08 18:05:47 +0000 - Optimized database schema
 2020-12-08 15:58:23 +0000 - Refactored code to adhere to PEP 8 guidelines
 2020-12-14 13:45:43 +0000 - Optimized database schema
+2020-12-14 19:42:08 +0000 - Updated documentation with examples
