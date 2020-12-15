@@ -72,3 +72,4 @@
 2020-12-14 13:45:43 +0000 - Optimized database schema
 2020-12-14 19:42:08 +0000 - Updated documentation with examples
 2020-12-14 20:21:29 +0000 - Refactored CSS for improved styling
+2020-12-15 15:05:20 +0000 - Added support for OAuth authentication
